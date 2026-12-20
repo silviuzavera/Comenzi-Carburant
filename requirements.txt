@@ -3,4 +3,4 @@ pandas
 numpy
 requests
 ortools
-st-gsheets-connectio
+st-ghsheets-connection
