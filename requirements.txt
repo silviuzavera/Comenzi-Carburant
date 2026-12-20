@@ -3,4 +3,4 @@ pandas
 numpy
 requests
 ortools
-st-ghsheets-connection
+gspread
